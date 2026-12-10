@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 3.1.0 - 2026-12-10
+
+- Updated `cross-spawn`, `tar`, `ws` and `dompurify` to clear the high-severity findings of the image scan and `yarn npm audit`.
 - Replaced product branding and removed upstream cloud, support, update, and deployment destinations.
 - Disabled analytics by default.
 - Removed the docs.
