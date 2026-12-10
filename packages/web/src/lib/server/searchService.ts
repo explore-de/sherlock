@@ -45,8 +45,7 @@ export const search = async ({ query, maxMatchDisplayCount, whole}: SearchReques
         }
     });
 
-    let header: Record<string, string> = {};
-    header = {
+    const header: Record<string, string> = {
         "X-Tenant-ID": orgId.toString()
     };
 
@@ -118,8 +117,7 @@ export const listRepositories = async (orgId: number): Promise<ListRepositoriesR
         }
     });
 
-    let header: Record<string, string> = {};
-    header = {
+    const header: Record<string, string> = {
         "X-Tenant-ID": orgId.toString()
     };
 
