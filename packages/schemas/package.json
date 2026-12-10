@@ -10,7 +10,7 @@
     "devDependencies": {
         "@apidevtools/json-schema-ref-parser": "^16.1.1",
         "glob": "^14.0.8",
-        "json-schema-to-typescript": "^15.0.4",
+        "json-schema-to-typescript": "^16.0.0",
         "tsx": "^4.19.2",
         "typescript": "^5.7.3"
     },
