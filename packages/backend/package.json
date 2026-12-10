@@ -22,7 +22,7 @@
         "vitest": "^4.1.11"
     },
     "dependencies": {
-        "@gitbeaker/rest": "^40.5.1",
+        "@gitbeaker/rest": "^44.0.0",
         "@logtail/node": "^0.6.1",
         "@logtail/winston": "^0.6.1",
         "@octokit/rest": "^21.0.2",
