@@ -10,6 +10,12 @@ updates:
       time: "06:00"
       timezone: "Europe/Berlin"
     open-pull-requests-limit: 5
+    # react-resizable-panels 4.27 imports Activity from react; the React bundled with Next 15.5 does not export it, so next build fails. Drop this once Next is upgraded.
+    ignore:
+      - dependency-name: "react-resizable-panels"
+        update-types:
+          - "version-update:semver-minor"
+          - "version-update:semver-major"
     labels:
       - "dependencies"
       - "npm"
