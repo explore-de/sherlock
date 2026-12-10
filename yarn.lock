@@ -2488,18 +2488,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/browser-common@npm:^0.10.2":
-  version: 0.10.2
-  resolution: "@posthog/browser-common@npm:0.10.2"
+"@posthog/browser-common@npm:^0.15.2":
+  version: 0.15.8
+  resolution: "@posthog/browser-common@npm:0.15.8"
   dependencies:
-    "@posthog/core": "npm:^1.61.2"
-    "@posthog/types": "npm:^1.418.0"
+    "@posthog/core": "npm:^1.71.5"
+    "@posthog/types": "npm:^1.428.1"
+    dompurify: "npm:^3.5.0"
+    fflate: "npm:^0.4.8"
     preact: "npm:^10.29.3"
-  checksum: 10c0/b7ac79ff89376d7f9f9a20b1ecbad65896105b2b09be96acd5582b515379d37b1aecde8b425863c30d036d94fabad6e63575638dc850baf17bdf93bdb419bb6e
+  checksum: 10c0/dd4b49840ff3e1b84460c6faacd9d8076f01b5c1f02eb826354494f330530aadbd594ea7f7e9be3d6c44632599dba231137dc4783a63d7d375595ff7194c922a
   languageName: node
   linkType: hard
 
-"@posthog/core@npm:^1.61.2, @posthog/core@npm:^1.68.0":
+"@posthog/core@npm:^1.68.0":
   version: 1.68.0
   resolution: "@posthog/core@npm:1.68.0"
   dependencies:
@@ -2508,10 +2510,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/types@npm:^1.418.0, @posthog/types@npm:^1.425.1":
+"@posthog/core@npm:^1.70.0, @posthog/core@npm:^1.71.5":
+  version: 1.72.2
+  resolution: "@posthog/core@npm:1.72.2"
+  dependencies:
+    "@posthog/types": "npm:^1.428.1"
+  checksum: 10c0/9346ea4c1f568357f2de85695cc6deae6deb368ac963ed864e834bb372dbf5c4480fc74ea548a98be14c7248ad2ef905a9f8e815da95bbdd0afefaf2f03dc747
+  languageName: node
+  linkType: hard
+
+"@posthog/types@npm:^1.425.1":
   version: 1.425.1
   resolution: "@posthog/types@npm:1.425.1"
   checksum: 10c0/19aba316d9a2ba9b5a6ae51add61659527273368076194d77b69a15f8e98b76cb63f49c69770f5a223e6c4f07812ed32b33b64b96b2a5325d981c44d16ebe612
+  languageName: node
+  linkType: hard
+
+"@posthog/types@npm:^1.428.1":
+  version: 1.428.1
+  resolution: "@posthog/types@npm:1.428.1"
+  checksum: 10c0/a609e28a3e1a8c7266159b1906ed2909aa12d2e83794ed744ef94f18d9b023bb0dc5308ee2b1b11eedba8b73830b5fd212fc8adea1bc897df1d345e2f5a2db87
   languageName: node
   linkType: hard
 
@@ -4552,7 +4570,7 @@ __metadata:
     nodemailer: "npm:^10.6.3"
     npm-run-all: "npm:^4.1.5"
     postcss: "npm:^8"
-    posthog-js: "npm:^1.438.16"
+    posthog-js: "npm:^1.457.1"
     pretty-bytes: "npm:^7.2.0"
     psl: "npm:^1.15.0"
     react: "npm:^19.3.1"
@@ -4562,7 +4580,7 @@ __metadata:
     react-hook-form: "npm:^7.92.0"
     react-hotkeys-hook: "npm:^5.4.0"
     react-icons: "npm:^5.7.0"
-    react-resizable-panels: "npm:~4.15.3"
+    react-resizable-panels: "npm:~4.27.0"
     server-only: "npm:^0.0.1"
     sharp: "npm:^0.35.6"
     strip-json-comments: "npm:^5.1.0"
@@ -7146,15 +7164,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.4.13":
-  version: 3.4.17
-  resolution: "dompurify@npm:3.4.17"
+"dompurify@npm:^3.4.18, dompurify@npm:^3.5.0":
+  version: 3.5.1
+  resolution: "dompurify@npm:3.5.1"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10c0/6a12251ef5e700fc91b6d96d33e9f8b5fd590c55276f632cf42d182c5808e9f48d5bef435ab26eac235dfcc05ed8fe95e1c8308dcc502bf1050e561f14d0361a
+  checksum: 10c0/5c61504ed2f7ecb45b5f095926dcc0df1fd1115874269707b7c1adf72a12d30a94b6a8a3d5696822b7e0aa8e85e1da1322b0d86d1f7f7050ad486403cd5a1d81
   languageName: node
   linkType: hard
 
@@ -10834,25 +10852,25 @@ __metadata:
   linkType: hard
 
 "postcss@npm:^8, postcss@npm:^8.5.25, postcss@npm:^8.5.28, postcss@npm:^8.5.30":
-  version: 8.5.32
-  resolution: "postcss@npm:8.5.32"
+  version: 8.5.34
+  resolution: "postcss@npm:8.5.34"
   dependencies:
     nanoid: "npm:^3.3.20"
     picocolors: "npm:^1.1.1"
-    source-map-js: "npm:^1.2.2"
-  checksum: 10c0/5fa6cad84e277c2ced965dc7e8e7c0b8d7e5b76a6835591b57a43fde46e671d0c8428d365e9141c080abaae5441d495ed77ffd7472c5bd41d6c2154bd03c01d7
+    source-map-js: "npm:^1.2.4"
+  checksum: 10c0/8345019777ceeda8c4a9b8c3155840b591ebb63e1b659762f9ea88f897b3d29dd1d0915fca9359704a515b6d49c3a0761ec77a13d469090979c3b405699960d0
   languageName: node
   linkType: hard
 
-"posthog-js@npm:^1.438.16":
-  version: 1.443.0
-  resolution: "posthog-js@npm:1.443.0"
+"posthog-js@npm:^1.457.1":
+  version: 1.457.1
+  resolution: "posthog-js@npm:1.457.1"
   dependencies:
-    "@posthog/browser-common": "npm:^0.10.2"
-    "@posthog/core": "npm:^1.61.2"
-    "@posthog/types": "npm:^1.418.0"
+    "@posthog/browser-common": "npm:^0.15.2"
+    "@posthog/core": "npm:^1.70.0"
+    "@posthog/types": "npm:^1.428.1"
     core-js: "npm:^3.49.0"
-    dompurify: "npm:^3.4.13"
+    dompurify: "npm:^3.4.18"
     fflate: "npm:^0.4.8"
     preact: "npm:^10.29.3"
     query-selector-shadow-dom: "npm:^1.0.1"
@@ -10866,7 +10884,7 @@ __metadata:
       optional: true
     react:
       optional: true
-  checksum: 10c0/aefc5933669488fbe573693fc86696c35dd4ea50a5ceac7bc29aa76dd48a8c548e61e87e6b9220f6c8f3acc451f6c3387c05f32c1c03e4f2c52dfe17a11c0ff3
+  checksum: 10c0/e545fd7173fb6838747fcfd8b895ba55bac11fa70ee8d8c435a0fc02f4d51341ce3ffecafeb6f36567c9955c60e48ca1d1153e1b26c869270902689b47b175a7
   languageName: node
   linkType: hard
 
@@ -11297,9 +11315,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-resizable-panels@npm:~4.15.3":
-  version: 4.15.3
-  resolution: "react-resizable-panels@npm:4.15.3"
+"react-resizable-panels@npm:~4.27.0":
+  version: 4.27.0
+  resolution: "react-resizable-panels@npm:4.27.0"
   peerDependencies:
     "@types/react": ^18.2.6 || ^19.0.0
     react: ^18.0.0 || ^19.0.0
@@ -11307,7 +11325,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/87d22b07dc06bfa11cf3f489bf42ea7024a4be8f061a61c33a44650b851bc865a0e934d568484923c28625234a5583678bf7ae9463afba1364157405136d301d
+  checksum: 10c0/c5d4cfbf0b6e3713b4daacb6ce3f5ca95c775d26f1992e463db48483b4087e27ec0f41e1dfc064a1b632460e0672b5faed605cb03a73e63875bd74a09f8952f5
   languageName: node
   linkType: hard
 
@@ -12223,10 +12241,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.2":
+"source-map-js@npm:^1.2.1":
   version: 1.2.2
   resolution: "source-map-js@npm:1.2.2"
   checksum: 10c0/d5d6dec62266834f83dd4f8a2606a196fb1a006ca5d53b0ef80ee513b7eba2f4e2ae241f4bc129ae7e9b80dea24f6e3d92b446b7e6e96be7653cab8888168a94
+  languageName: node
+  linkType: hard
+
+"source-map-js@npm:^1.2.4":
+  version: 1.3.0
+  resolution: "source-map-js@npm:1.3.0"
+  checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
   languageName: node
   linkType: hard
 
