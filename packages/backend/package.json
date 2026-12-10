@@ -15,7 +15,7 @@
         "@types/micromatch": "^4.0.10",
         "@types/node": "^22.7.5",
         "cross-env": "^10.1.0",
-        "json-schema-to-typescript": "^15.0.2",
+        "json-schema-to-typescript": "^16.0.0",
         "tsc-watch": "^7.2.1",
         "tsx": "^4.19.1",
         "typescript": "^5.6.2",
