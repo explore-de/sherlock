@@ -25,7 +25,7 @@
         "@gitbeaker/rest": "^40.5.1",
         "@logtail/node": "^0.6.1",
         "@logtail/winston": "^0.6.1",
-        "@octokit/rest": "^21.0.2",
+        "@octokit/rest": "^22.0.1",
         "@sentry/cli": "^2.42.2",
         "@sentry/node": "^11.23.0",
         "@sentry/profiling-node": "^10.75.3",
