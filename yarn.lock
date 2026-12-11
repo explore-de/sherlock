@@ -1229,36 +1229,36 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@gitbeaker/core@npm:^40.6.0":
-  version: 40.6.0
-  resolution: "@gitbeaker/core@npm:40.6.0"
+"@gitbeaker/core@npm:44.0.1":
+  version: 44.0.1
+  resolution: "@gitbeaker/core@npm:44.0.1"
   dependencies:
-    "@gitbeaker/requester-utils": "npm:^40.6.0"
-    qs: "npm:^6.12.2"
+    "@gitbeaker/requester-utils": "npm:44.0.1"
+    picoquery: "npm:^2.5.0"
     xcase: "npm:^2.0.1"
-  checksum: 10c0/832e13ad8390b36d52eef9a103d18a9379c91d7616920fd17887f98c67bc93602cbc1b02c151a649c8a665e197dcb5bf243daabc9020e5d6b2324b827722694c
+  checksum: 10c0/28471a710e0dd0b3acdbeea11eec4fdaca8ae03d0c92d44d43ade942f576868b2f28f432a2f9b6fe0143e1c8a398ba3cf839cd6900dd3ad639a4ed082295a792
   languageName: node
   linkType: hard
 
-"@gitbeaker/requester-utils@npm:^40.6.0":
-  version: 40.6.0
-  resolution: "@gitbeaker/requester-utils@npm:40.6.0"
+"@gitbeaker/requester-utils@npm:44.0.1":
+  version: 44.0.1
+  resolution: "@gitbeaker/requester-utils@npm:44.0.1"
   dependencies:
-    picomatch-browser: "npm:^2.2.6"
-    qs: "npm:^6.12.2"
-    rate-limiter-flexible: "npm:^4.0.1"
+    picomatch: "npm:^4.0.5"
+    picoquery: "npm:^2.5.0"
+    rate-limiter-flexible: "npm:^11.2.0"
     xcase: "npm:^2.0.1"
-  checksum: 10c0/b3c2746062b61ea2612742c2e940cbe9afeed6bee40d06085485dbb238cfb923953db42ec2a61caa5dcc3bccf08d3b540bcf962de2d2c67b5d31a1a93aa19133
+  checksum: 10c0/cd9713311ed92ec83c89ba98b276db95aecdf8694b731c58249894a4a686dffb258edaf9890fede99b8cb1eb75a51337880eadf4bd2a4d23123a794e7f7a585f
   languageName: node
   linkType: hard
 
-"@gitbeaker/rest@npm:^40.5.1":
-  version: 40.6.0
-  resolution: "@gitbeaker/rest@npm:40.6.0"
+"@gitbeaker/rest@npm:^44.0.1":
+  version: 44.0.1
+  resolution: "@gitbeaker/rest@npm:44.0.1"
   dependencies:
-    "@gitbeaker/core": "npm:^40.6.0"
-    "@gitbeaker/requester-utils": "npm:^40.6.0"
-  checksum: 10c0/d14ff9b712c829cf3b3198d82e4ad8c9af5c208ba1d31f9be86465f599e02f807ce166972c1473ca0ed792e837a2f6b000892dbdd7d8cbbd32067367f611bfdc
+    "@gitbeaker/core": "npm:44.0.1"
+    "@gitbeaker/requester-utils": "npm:44.0.1"
+  checksum: 10c0/3bb2f17dbbedcc891a8df4f9901d6438e35367eba9dd9ddd7a1dce526693e67f2a7ffe0e5e75fce4ac652a37028f3f66b07525a797425d41c995ae60cb34caa5
   languageName: node
   linkType: hard
 
@@ -4451,7 +4451,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@sherlock/backend@workspace:packages/backend"
   dependencies:
-    "@gitbeaker/rest": "npm:^40.5.1"
+    "@gitbeaker/rest": "npm:^44.0.1"
     "@logtail/node": "npm:^0.6.1"
     "@logtail/winston": "npm:^0.6.1"
     "@octokit/rest": "npm:^21.0.2"
@@ -10720,13 +10720,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"picomatch-browser@npm:^2.2.6":
-  version: 2.2.6
-  resolution: "picomatch-browser@npm:2.2.6"
-  checksum: 10c0/bf97d3e6f77dee776fe4cc7728037931b681c56e1fd964023ed797de341a0e32dcc1e90a5552cc74923cb97566464870a37be188b09e3db7279f9e9a9b12d977
-  languageName: node
-  linkType: hard
-
 "picomatch@npm:^2.3.1":
   version: 2.3.2
   resolution: "picomatch@npm:2.3.2"
@@ -10734,10 +10727,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"picomatch@npm:^4.0.2, picomatch@npm:^4.0.3, picomatch@npm:^4.0.4, picomatch@npm:^4.0.7":
+"picomatch@npm:^4.0.2, picomatch@npm:^4.0.3, picomatch@npm:^4.0.4, picomatch@npm:^4.0.5, picomatch@npm:^4.0.7":
   version: 4.0.7
   resolution: "picomatch@npm:4.0.7"
   checksum: 10c0/beb6ae02c43ae44e84883b90830196d9046b1726ead292adcf7f57945e0bb0d992d68563d87e03b484b6f3c9a5c6defda7523477f047d7f0e663f126cc01787f
+  languageName: node
+  linkType: hard
+
+"picoquery@npm:^2.5.0":
+  version: 2.5.0
+  resolution: "picoquery@npm:2.5.0"
+  checksum: 10c0/ac22a7622ecf6f6c0d2657b04d2ca346f814ff4d343827e6ca53d2d5cecfebee18d80b1290b916d11db6f62866bec26e92bb0a0d7939bd15971e60320db8d265
   languageName: node
   linkType: hard
 
@@ -11035,7 +11035,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"qs@npm:^6.12.2, qs@npm:^6.14.0, qs@npm:^6.16.1":
+"qs@npm:^6.14.0, qs@npm:^6.16.1":
   version: 6.17.0
   resolution: "qs@npm:6.17.0"
   dependencies:
@@ -11093,10 +11093,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rate-limiter-flexible@npm:^4.0.1":
-  version: 4.0.1
-  resolution: "rate-limiter-flexible@npm:4.0.1"
-  checksum: 10c0/93db9ed61a62c4d7d411713e12ed9cd7ea196a08b81cb289156f7ff0fe85bd4607916e82be750d2d8c44248dafefaff3f4a1cd4b7caae077b078573ad7f24fa6
+"rate-limiter-flexible@npm:^11.2.0":
+  version: 11.7.1
+  resolution: "rate-limiter-flexible@npm:11.7.1"
+  checksum: 10c0/7cec12d0ed81be57a9e5c0080e2bddbe8556cec1b515e9e708b98a84baec984ffaf048589762ba7bbc98e394449339bc4b7be8d7be72490dba7b8aa5e62e7e8c
   languageName: node
   linkType: hard
 
